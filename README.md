@@ -28,6 +28,7 @@ In our work, we look to drive editorial impact, drive innovation, operate respon
   * [Neil Berg](https://www.nytimes.com/by/neil-berg) ([github](https://github.com/neil-berg))
   * [Rachel Shorey](https://www.nytimes.com/by/rachel-shorey)  ([github](https://github.com/rshorey))
   * [Will Houp](https://www.nytimes.com/by/will-houp) ([github](https://github.com/willhoup))
+  * William Tong([github](https://github.com/william2tong))
 
 ## A sampling of recent projects
 
